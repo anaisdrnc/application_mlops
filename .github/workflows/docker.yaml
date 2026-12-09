@@ -1,9 +1,4 @@
-<<<<<<< HEAD
 name: Construction image Docker
-=======
-
-name: Docker CI
->>>>>>> 198cda050f3e3f5b6fb6cd2e15f562912ec51e3a
 
 on:
   push:
@@ -11,7 +6,6 @@ on:
       - main
       - dev
 
-<<<<<<< HEAD
 
 jobs:
   docker:
@@ -35,31 +29,3 @@ jobs:
         with:
           push: true
           tags: anaisdrnc/application:latest
-=======
-jobs:
-  docker:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-
-      - name: Login to Docker Hub
-        uses: docker/login-action@v4
-        with:
-          username: ${{ vars.DOCKERHUB_USERNAME }}
-          password: ${{ secrets.DOCKERHUB_TOKEN }}
-
-      - name: Set up QEMU
-        uses: docker/setup-qemu-action@v4
-
-      - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v4
-
-      - name: Build and push
-        uses: docker/build-push-action@v7
-        with:
-          context: .
-          push: true
-          tags: ${{ vars.DOCKERHUB_USERNAME }}/application:latest
->>>>>>> 198cda050f3e3f5b6fb6cd2e15f562912ec51e3a
