@@ -1,0 +1,17 @@
+
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: dvf-ingress
+spec:
+  rules:
+  - host: api-dvf-anaisdrnc.lab.sspcloud.fr
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: dvf-service
+            port:
+              number: 80
