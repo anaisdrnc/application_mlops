@@ -11,4 +11,8 @@ RUN uv sync
 
 COPY train.py .
 COPY src ./src
-CMD ["uv", "run", "train.py"]
+COPY app ./app
+
+EXPOSE 8000
+
+CMD ["./app/run.sh"]

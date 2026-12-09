@@ -1,0 +1,7 @@
+.env
+.venv
+.git
+model.skops
+__pycache__
+*.log
+prediction_error.png
