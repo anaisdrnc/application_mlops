@@ -1,41 +1,10 @@
-# Prix de l'immobilier en petite couronne parisienne
+# Exercices d'application du cours de "Mise en production de projets de data science" (ENSAE, voie data science)
 
-Prédiction du prix au m² des logements vendus en 2022 à Paris et dans
-les départements de la petite couronne (92, 93, 94), à partir des
-données DVF enrichies par des données socio-économiques (Filosofi).
+Point de départ du projet du cours de mise en production de l'ENSAE.
 
-Exercice fil rouge du cours de "Mise en production de projets de data science" (ENSAE), guidé sur https://ensae-reproductibilite.github.io/website/chapters/application.html
+Exercice fil rouge guidé sur https://ensae-reproductibilite.github.io/website/chapters/application.html
 
-## Utilisation
 
-Créer l'environnement virtuel à partir du `pyproject.toml` et du `uv.lock` avec [`uv`](https://docs.astral.sh/uv/):
-
-```bash
-uv sync
-```
-
-Pour pouvoir utiliser ce projet, il
-est recommandé de créer un fichier `.env`
-ayant la structure suivante:
-
-```yaml
-JETON_API="####" #renseigner la valeur pertinente
-```
-
-Lancer ensuite la chaîne de traitement:
-
-```bash
-uv run main.py
-```
-
-## Contribuer
-
-Avant chaque _commit_, un _hook_ `pre-commit` vérifie le code avec `ruff`
-(_linter_ et _formatter_). Pour l'activer dans votre copie du dépôt:
-
-```bash
-uvx pre-commit install
-```
 
 ## Sources utilisées
 
